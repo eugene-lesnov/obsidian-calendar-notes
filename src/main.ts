@@ -541,7 +541,7 @@ export default class CalendarNotesPlugin extends Plugin {
     void this.itemReconciliationQueue.enqueue(file, trigger, previousDateId)
       .then(() => this.reportedReconcileFailures.delete(path))
       .catch((error) => {
-        console.error("Failed to synchronize Calendar Notes item name and date.", error);
+        console.error("Failed to synchronize Calendar Notes & Tasks item name and date.", error);
         this.notifyReconcileFailure(path);
       });
   }

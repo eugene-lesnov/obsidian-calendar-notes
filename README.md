@@ -1,6 +1,6 @@
-# Calendar Notes
+# Calendar Notes & Tasks
 
-Calendar Notes adds a compact sidebar calendar for dated notes and file-based tasks.
+Calendar Notes & Tasks adds a compact sidebar calendar for dated notes and file-based tasks.
 Plan several items for the same day, track overdue work, and keep everything as
 plain Markdown files in your vault.
 
@@ -15,7 +15,7 @@ plain Markdown files in your vault.
 
 ## How it works
 
-Each note or task is a regular Markdown file. Calendar Notes stores its metadata in
+Each note or task is a regular Markdown file. Calendar Notes & Tasks stores its metadata in
 frontmatter. For notes, the date in the filename and frontmatter stays synchronized.
 
 Notes use one configured folder. Tasks are organized into configurable lists, each
@@ -36,7 +36,7 @@ day. Completing a recurring task creates its next future occurrence as a separat
 file.
 
 Configure folders, templates, task lists, date format, week start, and default item
-names in **Settings → Calendar Notes**.
+names in **Settings → Calendar Notes & Tasks**.
 
 ## Installation
 
@@ -56,10 +56,10 @@ Download `main.js`, `manifest.json`, and `styles.css` from the
 and copy them to:
 
 ```text
-<vault>/.obsidian/plugins/calendar-notes/
+<vault>/.obsidian/plugins/lesnov-calendar-notes-and-tasks/
 ```
 
-Reload Obsidian and enable **Calendar Notes** under **Community plugins**.
+Reload Obsidian and enable **Calendar Notes & Tasks** under **Community plugins**.
 
 ## Development
 

@@ -155,14 +155,14 @@ const defaultStrings: AppLocalization = {
   dateFormatMigrationTitle: "Change date format",
   dateFormatMigrationSummary: "Date format will change from {{from}} to {{to}}.",
   dateFormatMigrationCounts:
-    "Calendar Notes items to update: {{items}}. Files to rename: {{renames}}.",
+    "Calendar Notes & Tasks items to update: {{items}}. Files to rename: {{renames}}.",
   dateFormatMigrationSample: "For example: {{from}} becomes {{to}}.",
   dateFormatMigrationConfirmLabel: "Change format",
   dateFormatMigrationCancelLabel: "Cancel",
   dateFormatMigrationDone:
-    "Date format changed. Calendar Notes items updated: {{items}}.",
+    "Date format changed. Calendar Notes & Tasks items updated: {{items}}.",
   dateFormatMigrationFailed:
-    "Failed to update {{count}} Calendar Notes items. They keep the old format and may be unavailable in Calendar Notes until fixed.",
+    "Failed to update {{count}} Calendar Notes & Tasks items. They keep the old format and may be unavailable in Calendar Notes & Tasks until fixed.",
   weekStartLabel: "Week starts on",
   taskFilenameDateLabel: "Date in task file names",
   taskFilenameDateDescription:
@@ -179,7 +179,7 @@ const defaultStrings: AppLocalization = {
     "Failed to update {{count}} task file names. The setting was not changed.",
   notesFolderName: "Notes",
   notesFolderLabel: "Notes folder",
-  notesFolderDescription: "Folder where Calendar Notes stores notes. Subfolders are included.",
+  notesFolderDescription: "Folder where Calendar Notes & Tasks stores notes. Subfolders are included.",
   taskListsSectionLabel: "Task lists",
   addTaskListLabel: "Add task list",
   setupTaskListLabel: "Set up task list",
@@ -197,7 +197,7 @@ const defaultStrings: AppLocalization = {
   noteTemplateName: "Note",
   taskTemplateName: "Task",
   taskListNameLabel: "Name",
-  taskListNameDescription: "Name shown in the Calendar Notes task lists section.",
+  taskListNameDescription: "Name shown in the Calendar Notes & Tasks task lists section.",
   taskListColorLabel: "Color",
   taskListColorDescription: "Color marker for this list and its tasks.",
   taskListActiveFolderLabel: "Active folder",
@@ -246,12 +246,12 @@ const defaultStrings: AppLocalization = {
   noteTemplateDescription: "Path to the template used to create new notes.",
   taskTemplateLabel: "New task template",
   taskTemplateDescription: "Path to the template used to create new tasks in this list.",
-  toggleCalendarNotesCommandLabel: "Toggle Calendar Notes",
-  calendarNotesRibbonLabel: "Calendar Notes",
+  toggleCalendarNotesCommandLabel: "Toggle Calendar Notes & Tasks",
+  calendarNotesRibbonLabel: "Calendar Notes & Tasks",
   createNoteTodayCommandLabel: "Create note for today",
   createTaskTodayCommandLabel: "Create task for today",
   reopenCurrentTaskCommandLabel: "Reopen current task",
-  calendarNotesViewTitle: "Calendar Notes",
+  calendarNotesViewTitle: "Calendar Notes & Tasks",
   previousMonthTitle: "Previous month",
   nextMonthTitle: "Next month",
   todayButtonLabel: "Today",
@@ -293,12 +293,12 @@ const defaultStrings: AppLocalization = {
   taskRepeatOverdueMetaLabel: "{{repeat}} · Overdue: {{date}}",
   taskRepeatScheduledStatusMetaLabel: "{{repeat}} · Scheduled",
   taskRepeatOverdueStatusMetaLabel: "{{repeat}} · Overdue",
-  createCalendarNoteFolderError: "Cannot create a Calendar Notes note: folder {{path}} is not available.",
+  createCalendarNoteFolderError: "Cannot create a Calendar Notes & Tasks note: folder {{path}} is not available.",
   createCalendarTaskFolderError: "Cannot create a task: folder {{path}} is not available.",
   createCalendarNoteTemplateReadError:
-    "Cannot create a Calendar Notes note: failed to find or read template note {{path}}.",
+    "Cannot create a Calendar Notes & Tasks note: failed to find or read template note {{path}}.",
   createCalendarTaskTemplateReadError:
-    "Cannot create a Calendar Notes task: failed to find or read template note {{path}}.",
+    "Cannot create a Calendar Notes & Tasks task: failed to find or read template note {{path}}.",
   repeatAdvanceError: "Failed to move the repeating task to its next date.",
   repeatOccurrenceConflictError:
     "Cannot create the next occurrence of the task: {{path}} already exists.",
@@ -319,14 +319,14 @@ const localizations: Record<string, Partial<AppLocalization>> = {
     dateFormatMigrationTitle: "Смена формата даты",
     dateFormatMigrationSummary: "Формат даты изменится с {{from}} на {{to}}.",
     dateFormatMigrationCounts:
-      "Будет обновлено элементов Calendar Notes: {{items}}. Файлов будет переименовано: {{renames}}.",
+      "Будет обновлено элементов Calendar Notes & Tasks: {{items}}. Файлов будет переименовано: {{renames}}.",
     dateFormatMigrationSample: "Например: {{from}} станет {{to}}.",
     dateFormatMigrationConfirmLabel: "Сменить формат",
     dateFormatMigrationCancelLabel: "Отмена",
     dateFormatMigrationDone:
-      "Формат даты изменен. Обновлено элементов Calendar Notes: {{items}}.",
+      "Формат даты изменен. Обновлено элементов Calendar Notes & Tasks: {{items}}.",
     dateFormatMigrationFailed:
-      "Не удалось обновить элементы Calendar Notes: {{count}}. Они остались в старом формате и могут быть недоступны в Calendar Notes, пока это не исправлено.",
+      "Не удалось обновить элементы Calendar Notes & Tasks: {{count}}. Они остались в старом формате и могут быть недоступны в Calendar Notes & Tasks, пока это не исправлено.",
     weekStartLabel: "Первый день недели",
     taskFilenameDateLabel: "Дата в именах файлов задач",
     taskFilenameDateDescription:
@@ -343,7 +343,7 @@ const localizations: Record<string, Partial<AppLocalization>> = {
       "Не удалось обновить имена файлов задач: {{count}}. Настройка не изменена.",
     notesFolderName: "Заметки",
     notesFolderLabel: "Папка заметок",
-    notesFolderDescription: "Папка для заметок Calendar Notes. Учитываются вложенные папки.",
+    notesFolderDescription: "Папка для заметок Calendar Notes & Tasks. Учитываются вложенные папки.",
     taskListsSectionLabel: "Списки задач",
     addTaskListLabel: "Добавить список задач",
     setupTaskListLabel: "Настроить список задач",
@@ -362,7 +362,7 @@ const localizations: Record<string, Partial<AppLocalization>> = {
     noteTemplateName: "Заметка",
     taskTemplateName: "Задача",
     taskListNameLabel: "Название",
-    taskListNameDescription: "Название списка в блоке задач Calendar Notes.",
+    taskListNameDescription: "Название списка в блоке задач Calendar Notes & Tasks.",
     taskListColorLabel: "Цвет",
     taskListColorDescription: "Цветовой маркер списка и его задач.",
     taskListActiveFolderLabel: "Папка активных задач",
@@ -414,11 +414,11 @@ const localizations: Record<string, Partial<AppLocalization>> = {
     taskTemplateLabel: "Шаблон новой задачи",
     taskTemplateDescription:
       "Путь к шаблону, по которому будут создаваться новые задачи этого списка.",
-    toggleCalendarNotesCommandLabel: "Открыть или закрыть Calendar Notes",
+    toggleCalendarNotesCommandLabel: "Открыть или закрыть Calendar Notes & Tasks",
     createNoteTodayCommandLabel: "Создать заметку на сегодня",
     createTaskTodayCommandLabel: "Создать задачу на сегодня",
     reopenCurrentTaskCommandLabel: "Вернуть текущую задачу в активные",
-    calendarNotesViewTitle: "Calendar Notes",
+    calendarNotesViewTitle: "Calendar Notes & Tasks",
     previousMonthTitle: "Предыдущий месяц",
     nextMonthTitle: "Следующий месяц",
     todayButtonLabel: "Сегодня",
@@ -461,13 +461,13 @@ const localizations: Record<string, Partial<AppLocalization>> = {
     taskRepeatScheduledStatusMetaLabel: "{{repeat}} · Запланировано",
     taskRepeatOverdueStatusMetaLabel: "{{repeat}} · Просрочено",
     createCalendarNoteFolderError:
-      "Не удалось создать заметку Calendar Notes: папка {{path}} недоступна.",
+      "Не удалось создать заметку Calendar Notes & Tasks: папка {{path}} недоступна.",
     createCalendarTaskFolderError:
       "Не удалось создать задачу: папка {{path}} недоступна.",
     createCalendarNoteTemplateReadError:
-      "Не удалось создать заметку Calendar Notes: не получилось найти или прочитать заметку-шаблон {{path}}.",
+      "Не удалось создать заметку Calendar Notes & Tasks: не получилось найти или прочитать заметку-шаблон {{path}}.",
     createCalendarTaskTemplateReadError:
-      "Не удалось создать задачу Calendar Notes: не получилось найти или прочитать заметку-шаблон {{path}}.",
+      "Не удалось создать задачу Calendar Notes & Tasks: не получилось найти или прочитать заметку-шаблон {{path}}.",
     repeatAdvanceError: "Не удалось перенести повторяющуюся задачу на следующую дату.",
     repeatOccurrenceConflictError:
       "Не удалось создать следующее повторение задачи: {{path}} уже существует.",

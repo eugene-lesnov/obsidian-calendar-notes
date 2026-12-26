@@ -150,7 +150,7 @@ export function planDateFormatMigration(
 
 async function applyEntry(app: App, entry: DateFormatMigrationEntry): Promise<boolean> {
   if (entry.file.path !== entry.originalPath) {
-    throw new Error(`Calendar Notes item moved during date migration: ${entry.originalPath}`);
+    throw new Error(`Calendar Notes & Tasks item moved during date migration: ${entry.originalPath}`);
   }
 
   if (entry.targetPath && app.vault.getAbstractFileByPath(entry.targetPath)) {
@@ -165,7 +165,7 @@ async function applyEntry(app: App, entry: DateFormatMigrationEntry): Promise<bo
           valueSignature(frontmatter.date) !== entry.originalDateSignature
           || valueSignature(frontmatter.completed) !== entry.originalCompletedSignature
         ) {
-          throw new Error(`Calendar Notes item changed during date migration: ${entry.originalPath}`);
+          throw new Error(`Calendar Notes & Tasks item changed during date migration: ${entry.originalPath}`);
         }
 
         if (entry.date) {
@@ -193,7 +193,7 @@ async function applyEntry(app: App, entry: DateFormatMigrationEntry): Promise<bo
     try {
       await app.fileManager.renameFile(entry.file, entry.originalPath);
     } catch (rollbackError) {
-      console.error("Failed to roll back Calendar Notes item rename after migration error.", rollbackError);
+      console.error("Failed to roll back Calendar Notes & Tasks item rename after migration error.", rollbackError);
     }
 
     throw error;
@@ -223,7 +223,7 @@ export async function applyDateFormatMigration(
 
       applied.push(entry);
     } catch (error) {
-      console.error("Failed to migrate Calendar Notes item to the new date format.", error);
+      console.error("Failed to migrate Calendar Notes & Tasks item to the new date format.", error);
       failures.push(entry.file.path);
       break;
     }
@@ -267,7 +267,7 @@ export async function rollbackDateFormatMigration(
         await app.fileManager.renameFile(entry.file, entry.originalPath);
       }
     } catch (error) {
-      console.error("Failed to roll back Calendar Notes date migration.", error);
+      console.error("Failed to roll back Calendar Notes & Tasks date migration.", error);
       failures.push(entry.file.path);
     }
   }

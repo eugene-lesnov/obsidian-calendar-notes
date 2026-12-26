@@ -216,7 +216,7 @@ export class CalendarNotesSettingTab extends PluginSettingTab {
           await this.plugin.saveSettingsAndReindex();
         } catch (rollbackSettingsError) {
           console.error(
-            "Failed to restore Calendar Notes settings after task filename migration error.",
+            "Failed to restore Calendar Notes & Tasks settings after task filename migration error.",
             rollbackSettingsError,
           );
           this.plugin.itemIndex.rebuild();
@@ -663,7 +663,7 @@ export class CalendarNotesSettingTab extends PluginSettingTab {
         try {
           await this.plugin.saveSettingsAndReindex();
         } catch (rollbackSettingsError) {
-          console.error("Failed to restore Calendar Notes settings after migration error.", rollbackSettingsError);
+          console.error("Failed to restore Calendar Notes & Tasks settings after migration error.", rollbackSettingsError);
           this.plugin.itemIndex.rebuild();
         }
 

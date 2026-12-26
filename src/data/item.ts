@@ -155,7 +155,7 @@ export function classifyItemFileDetailed(
     }
 
     if (!dateId) {
-      return { type: "invalid", reason: "Calendar Notes note requires a valid date." };
+      return { type: "invalid", reason: "Calendar Notes & Tasks note requires a valid date." };
     }
 
     return {

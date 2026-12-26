@@ -75,7 +75,7 @@ async function readTemplateBody(
 
     return parts ? { body: parts.body, fields: parts.frontmatter } : notifyFailure();
   } catch (error) {
-    console.warn("Failed to read Calendar Notes item template.", error);
+    console.warn("Failed to read Calendar Notes & Tasks item template.", error);
 
     return notifyFailure();
   }
