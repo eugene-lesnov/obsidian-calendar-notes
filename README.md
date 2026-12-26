@@ -46,13 +46,13 @@ Install [BRAT](https://github.com/TfTHacker/obsidian42-brat), run
 **BRAT: Add a beta plugin for testing**, and enter:
 
 ```text
-https://github.com/eugene-lesnov/obsidian-calendar-notes
+https://github.com/eugene-lesnov/obsidian-calendar-notes-and-tasks
 ```
 
 ### Manual
 
 Download `main.js`, `manifest.json`, and `styles.css` from the
-[latest release](https://github.com/eugene-lesnov/obsidian-calendar-notes/releases/latest)
+[latest release](https://github.com/eugene-lesnov/obsidian-calendar-notes-and-tasks/releases/latest)
 and copy them to:
 
 ```text

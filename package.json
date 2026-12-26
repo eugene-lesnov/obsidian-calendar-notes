@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-calendar-notes",
+  "name": "obsidian-calendar-notes-and-tasks",
   "version": "0.8.0",
   "description": "Plan dated notes and file-based tasks in a compact calendar, with lists, repeats, and overdue tracking.",
   "main": "main.js",
